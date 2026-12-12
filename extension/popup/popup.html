@@ -1,0 +1,18 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><link rel="stylesheet" href="popup.css"></head>
+<body>
+  <header><span class="logo">🛡️</span><b>AdShield</b><span id="host" class="muted"></span></header>
+  <section class="stats">
+    <div><b id="matched">0</b><span>blocked on this tab</span></div>
+    <div><b id="popunders">0</b><span>popup tabs closed</span></div>
+    <div><b id="redirects">0</b><span>redirects undone</span></div>
+  </section>
+  <button id="pause"></button>
+  <section>
+    <label for="dom">Block another domain</label>
+    <div class="row"><input id="dom" placeholder="e.g. annoying-ads.com"><button id="add">Add</button></div>
+    <ul id="custom"></ul>
+  </section>
+  <p class="muted small">Ad scripts are swapped for an empty file and detector checks are left alone, so anti-adblock walls stay quiet. Reload the page after changes.</p>
+  <script src="popup.js"></script>
+</body></html>
